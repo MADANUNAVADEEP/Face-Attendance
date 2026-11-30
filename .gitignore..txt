@@ -1,0 +1,13 @@
+*.jpg
+*.jpeg
+*.png
+students.csv
+attendance/
+dataset/
+static/photos/
+trainer.yml
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
